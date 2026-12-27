@@ -219,3 +219,7 @@ __marimo__/
 
 data/*.csv
 data/*.xlsx
+
+# GCP credentials
+*-key.json
+service-account*.json
